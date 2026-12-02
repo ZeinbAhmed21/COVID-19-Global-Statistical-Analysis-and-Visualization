@@ -1,5 +1,10 @@
 # COVID-19 Global Data Analysis & Statistical Modeling
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&labelColor=2b2b2b&logo=pandas&logoColor=white" alt="pandas">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&labelColor=2b2b2b&logo=powerbi&logoColor=black" alt="Power BI">
+<img src="https://img.shields.io/badge/Statistics-4b5563?style=flat-square&labelColor=2b2b2b" alt="Statistics"></p>
+
 An end-to-end data analysis project examining global COVID-19 trends using Python and Power BI.  
 This project demonstrates the complete data science workflow including data wrangling, exploratory data analysis (EDA), feature engineering, statistical modeling, hypothesis testing, and dimensionality reduction (PCA).
 
